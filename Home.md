@@ -1,6 +1,6 @@
 Welcome to the Project-Development wiki!
 
-Introduction
+**## Introduction**
 
 This project uses Git for version control, with the code hosted on GitHub. Version control helps us track changes, work together as a team, and manage different versions of the project efficiently. It ensures that we can easily go back to previous versions if needed and keeps our code organized while collaborating with others.
 
