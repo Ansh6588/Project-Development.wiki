@@ -3,7 +3,7 @@ Welcome to the Project-Development wiki!
 Introduction
 This project uses Git for version control, with the code hosted on GitHub. Version control helps us track changes, work together as a team, and manage different versions of the project efficiently. It ensures that we can easily go back to previous versions if needed and keeps our code organized while collaborating with others.
 
-Here are three more strong reasons for using Git and GitHub for version control in our project:
+Here are three strong reasons for using Git and GitHub for version control in our project:
 
 **### 1.Automatic Testing and Deployment**
 With GitHub, we can set up automated testing and deployment using GitHub Actions or other tools. This means every time we update the code, we can check if everything is working properly before making it live.
